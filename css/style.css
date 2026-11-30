@@ -239,12 +239,41 @@ h1 {
 	outline-offset: 3px;
 }
 
+.door-head {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+}
+
 .door-num {
 	font-family: var(--serif);
 	font-weight: 600;
 	font-size: 2rem;
 	line-height: 1;
 	color: var(--emerald);
+}
+
+.door-icon {
+	display: flex;
+	width: 1.35rem;
+	height: 1.35rem;
+	flex: none;
+}
+
+.door-icon svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.door.is-open .door-icon {
+	width: 1.05rem;
+	height: 1.05rem;
+}
+
+.door-icon .door-flag {
+	height: 0.95rem;
+	width: auto;
 }
 
 .door-meta {
